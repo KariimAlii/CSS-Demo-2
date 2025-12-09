@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+html {
+    /* font-size: 10px; */
+    font-size: 62.5%; /*  62.5% (default html font size = 16px) ====>  10px  */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+/* 
+    selector {
+        property: value;
+    }
+*/
+
+/* Element Selector */
+h1 {
+    color: red;
+}
+
+h3 {
+    background-color: green;
+    color: white;
+}
+
+/* ID Selector */
+#heading2 {
+    background-color: cyan;
+}
+
+/* Class Selector */
+.card {
+    border-color: red;
+    border-width: 2px;
+    border-style: solid;
+    /* display: inline; */
+}
+.card-img {
+    width: 150px;
+    height: auto;
+
+    /* height: 375px;
+    width: auto; */
+}
+
+p.paragraph-1 {
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 70px;
+    letter-spacing: 10px;
+    color: rgba(173, 177, 39, 0.8);
+    font-family: Roboto, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* Child Selector */
+/* .my-article-container a {
+    font-size: 70px;
+    color: red;
+    text-decoration: none;
+} */
+
+/* Direct Child Selector */
+.my-article-container > a {
+    font-size: 70px;
+    color: red;
+    text-decoration: none;
+}
+
+/* #article1 , #article2 {
+    color: green;
+} */
+
+/* Adjacent Selector */
+#article1 + article {
+    color: green;
+}
+
+/* Attribute Selector */
+input[type="password"] {
+    border: 5px solid red;
+}
+
+div[class="my-article-container"] {
+    background-color: #00f;
+}
+
+article[id="article3"] {
+    background-color: yellow;
+}
+
+/* Pseudo Classes */
+#firstCardImage:hover {
+    width: 300px;
+}
+
+.section-2 div:nth-of-type(2) {
+    background-color: cyan;
+    color: white;
+    border: 1px solid green;
+}
+
+.section-2 div:nth-of-type(2):hover {
+    background-color: white;
+}
+
+/* pseudo elements */
+.introduction::first-letter {
+    font-size: 40px;
+}
+
+#paragraph4 {
+    font-size: 30px;
+    color: red;
+}
+
+.from {
+    color: green;
+    font-size: 0.5rem; 
+    /* 
+        0.5 * html font size = 0.5 * 16px = 8px 
+    */
+    font-size: 0.5em;
+     /* 
+        0.5 * parent font size = 0.5 * 30px = 15px 
+    */
+}
